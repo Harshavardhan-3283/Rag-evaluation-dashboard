@@ -1,0 +1,38 @@
+# CloudScale AI Enterprise Platform Documentation
+
+## 1. Platform Architecture & Availability
+CloudScale AI is a distributed multi-tenant platform hosted across three primary cloud regions: us-east-1 (N. Virginia), eu-central-1 (Frankfurt), and ap-southeast-1 (Singapore). 
+
+The platform guarantees an uptime Service Level Agreement (SLA) of 99.95% for Enterprise tier customers and 99.9% for Professional tier customers. If availability drops below 99.95% in any calendar month, Enterprise customers are eligible for a 15% billing credit. If uptime drops below 99.0%, customers receive a 30% credit. Maintenance windows are scheduled exclusively on the second Sunday of each month between 02:00 UTC and 04:00 UTC.
+
+## 2. API Rate Limits & Quotas
+API quotas are enforced on a per-workspace basis using a sliding window rate limiter:
+- Starter Tier: 60 requests per minute (RPM), maximum 10,000 requests per day.
+- Professional Tier: 300 requests per minute (RPM), maximum 100,000 requests per day.
+- Enterprise Tier: 1,200 requests per minute (RPM), with no daily cap. Custom bursting up to 2,500 RPM can be requested via dedicated account managers.
+
+Exceeding the rate limit returns an HTTP 429 (Too Many Requests) with a `Retry-After` header indicating the required wait duration in seconds.
+
+## 3. Data Privacy, Encryption & Security Standards
+All customer data at rest is encrypted using AES-256 with AWS KMS managed keys. Customers on Enterprise plans can opt for Bring Your Own Key (BYOK) using AWS KMS or HashiCorp Vault. Data in transit is encrypted using TLS 1.3; TLS 1.1 and earlier are rejected at the edge proxies.
+
+CloudScale AI is SOC 2 Type II compliant and ISO/IEC 27001 certified. Audit logs are retained for 365 days for Enterprise accounts and 90 days for Professional accounts. User data is never used to train foundation models unless an explicit data-sharing agreement is executed in writing.
+
+## 4. Vector Database & Hybrid Retrieval Specifications
+CloudScale AI utilizes a hybrid search retrieval engine combining dense vector search (HNSW index, cosine distance metric) with sparse BM25 lexical search. Default vector dimensions are 1536 for OpenAI models and 768 for open-source HuggingFace embeddings.
+
+When querying the hybrid engine, the reciprocal rank fusion (RRF) parameter `k` is defaulted to 60. Results with a cosine similarity score below 0.65 are filtered out before re-ranking by the cross-encoder.
+
+## 5. Billing, Pricing & Cancellation Policy
+CloudScale pricing consists of a base subscription plus compute consumption credits:
+- Starter: $49 / month, includes 50,000 compute credits.
+- Professional: $299 / month, includes 500,000 compute credits. Extra credits cost $0.0005 each.
+- Enterprise: Custom annual contract starting at $15,000 / year, with dedicated Slack support and custom VPC peering.
+
+Invoices are issued on the 1st of every month with Net-30 payment terms. Subscriptions may be cancelled at any time with 30 days prior written notice. Unused compute credits expire at the end of each billing cycle and do not roll over to subsequent months.
+
+## 6. Incident Response & Support Tiers
+CloudScale provides 3 tiers of technical support:
+- Standard Support (Starter Tier): Email-only support with an initial response SLA of 24 business hours.
+- Priority Support (Professional Tier): Email and in-app chat with an initial response SLA of 4 hours for Severity 1 (Critical) incidents and 8 hours for Severity 2 incidents.
+- Dedicated 24/7/365 Support (Enterprise Tier): Direct phone bridge, dedicated Slack channel, and a guaranteed 15-minute response SLA for Severity 1 outages affecting production workloads.

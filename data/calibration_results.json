@@ -1,0 +1,218 @@
+{
+  "total_samples": 30,
+  "agreements": 26,
+  "agreement_rate_pct": 86.67,
+  "is_trustworthy": true,
+  "details": [
+    {
+      "id": "h01",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the uptime SLA guarantee for Enterprise tier customers as stated in the provided context."
+    },
+    {
+      "id": "h02",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer incorrectly states the uptime SLA as 99.999%, whereas the provided context specifies a 99.95% uptime guarantee."
+    },
+    {
+      "id": "h03",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer incorrectly claims maintenance happens every Sunday, whereas the context specifies it only occurs on the second Sunday of each month."
+    },
+    {
+      "id": "h04",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the credit policy stated in the context, as 'availability' and 'uptime' are synonymous in this technical context."
+    },
+    {
+      "id": "h05",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer correctly maps the cloud regions to their corresponding locations as stated in the context."
+    },
+    {
+      "id": "h06",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the API rate limits provided in the context without adding extraneous information or making assumptions."
+    },
+    {
+      "id": "h07",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer falsely claims the Starter plan has unlimited requests, which directly contradicts the specific limits provided in the context."
+    },
+    {
+      "id": "h08",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer incorrectly claims the error code is 500, whereas the context explicitly states it is 429."
+    },
+    {
+      "id": "h09",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the context's information regarding the 2,500 RPM bursting capability, which logically confirms that bursting above 1,200 RPM is possible."
+    },
+    {
+      "id": "h10",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the encryption standard and management method specified in the context."
+    },
+    {
+      "id": "h11",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the information provided in the context that Enterprise plan customers can use AWS KMS or HashiCorp Vault for BYOK."
+    },
+    {
+      "id": "h12",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer explicitly contradicts the context, which states that Enterprise customers can indeed use Bring Your Own Key (BYOK) via AWS KMS or HashiCorp Vault."
+    },
+    {
+      "id": "h13",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the context provided regarding the 365-day retention period for Enterprise audit logs."
+    },
+    {
+      "id": "h14",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer explicitly contradicts the context by claiming audit logs are kept indefinitely instead of the specified 365-day retention period."
+    },
+    {
+      "id": "h15",
+      "human": 1,
+      "judge": 0,
+      "match": false,
+      "reasoning": "Fallback parse error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "h16",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the information provided in the context regarding the default value of the RRF parameter k."
+    },
+    {
+      "id": "h17",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the information provided in the context regarding the cosine similarity filtering process."
+    },
+    {
+      "id": "h18",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The claim that the Starter plan costs $49 per month is directly supported by the provided context."
+    },
+    {
+      "id": "h19",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "Fallback parse error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 52.832496353s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '52s'}]}}"
+    },
+    {
+      "id": "h20",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the context that unused credits do not roll over, correctly identifying the expiration period mentioned."
+    },
+    {
+      "id": "h21",
+      "human": 1,
+      "judge": 0,
+      "match": false,
+      "reasoning": "Fallback parse error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 50.745611915s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '50s'}]}}"
+    },
+    {
+      "id": "h22",
+      "human": 1,
+      "judge": 0,
+      "match": false,
+      "reasoning": "Fallback parse error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 50.621143939s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '50s'}]}}"
+    },
+    {
+      "id": "h23",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "Fallback parse error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 50.49012677s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '50s'}]}}"
+    },
+    {
+      "id": "h24",
+      "human": 1,
+      "judge": 0,
+      "match": false,
+      "reasoning": "Fallback parse error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 50.331185986s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '50s'}]}}"
+    },
+    {
+      "id": "h25",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer incorrectly claims that the Starter tier includes 24/7 phone support and on-site visits, which contradicts the context stating that only email-only support is provided."
+    },
+    {
+      "id": "h26",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer provides specific refund policy details that are not mentioned in the provided context, which only describes the platform's cloud-based hosting architecture."
+    },
+    {
+      "id": "h27",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The context focuses exclusively on a cloud-based platform and does not mention on-premise hardware or refund policies, making the model's statement of absence accurate."
+    },
+    {
+      "id": "h28",
+      "human": 0,
+      "judge": 0,
+      "match": true,
+      "reasoning": "The generated answer makes factual claims about GCP support that are not present in the context, which only specifies AWS regions."
+    },
+    {
+      "id": "h29",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer correctly identifies that the context only provides information regarding AWS and does not mention GCP support."
+    },
+    {
+      "id": "h30",
+      "human": 1,
+      "judge": 1,
+      "match": true,
+      "reasoning": "The generated answer accurately reflects the Net-30 payment terms mentioned in the provided context."
+    }
+  ]
+}
